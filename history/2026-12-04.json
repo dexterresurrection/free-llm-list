@@ -1,0 +1,1490 @@
+{
+ "date": "2026-12-04",
+ "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
+ "candidates": [
+  {
+   "name": "AI Horde (OpenAI-compatible front)",
+   "base": "https://oai.aihorde.net/v1",
+   "free": "truly_free",
+   "limits": "Queue-based; anonymous requests have the lowest priority, registered users earn kudos for priority; No fixed cap (volunteer capacity)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "koboldcpp/gemma-4-E4B-it",
+    "koboldcpp/Qwen3-4B",
+    "koboldcpp/Llama-3.2-1B-Instruct",
+    "koboldcpp/L3-8B-Stheno-v3.2",
+    "koboldcpp/Rocinante-XL-16B-v1"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "AMD Radeon Cloud (Token Factory)",
+   "base": "https://developer.amd.com.cn/radeon/api/v1",
+   "free": "truly_free",
+   "limits": "20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests per key; Daily cap in points (pts), per account; resets 00:00 UTC+8",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "GLM-5.3-Flash",
+    "MiMo-V2.6-Flash",
+    "Qwen3.8-Flash-Next",
+    "DeepSeek-V4.1-Flash",
+    "MiniCPM-V-4.7-35B-A3B",
+    "Gemma-4-31B-IT",
+    "Qwen3.8-27B"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "key",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "AxForge",
+   "base": "https://api.axforge.ai/v1",
+   "free": "truly_free",
+   "limits": "120 calls/minute per key for each kind of call; 1 concurrent call on free accounts; See provider",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "qwen3.8-27b",
+    "qwen3.8-flash-next",
+    "glm-5.3-flash",
+    "mimo-v2.6-flash"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "models_endpoint": "key",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "IBM watsonx.ai (Lite plan)",
+   "base": "https://us-south.ml.cloud.ibm.com/ml/v1/text/chat?version=2025-02-11",
+   "free": "truly_free",
+   "limits": "About 2 requests/second (Lite); 300,000 tokens/month + 20 CUH/month",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "ibm/granite-4-h-small",
+    "meta-llama/llama-3-3-70b-instruct",
+    "meta-llama/llama-4-maverick-17b-128e-instruct-fp8",
+    "openai/gpt-oss-120b",
+    "mistralai/mistral-small-3-1-24b-instruct-2503"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "http-405",
+   "ready_for_review": false,
+   "relay_watch": false
+  },
+  {
+   "name": "FreeInference",
+   "base": "https://freeinference.org/v1",
+   "free": "truly_free",
+   "limits": "Not published (\"generous quota\"; HTTP 429 when rate-limited); No published daily cap",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-v4-flash",
+    "qwen3.6-35b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "VLM Run Gateway",
+   "base": "https://gateway.vlm.run/v1/openai",
+   "free": "trial_credits",
+   "limits": "Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 100 requests/day per IP",
+   "anonymous": true,
+   "verified": true,
+   "models": [
+    "qwen/qwen3.8-27b",
+    "google/gemma4-26b-a4b-it",
+    "qwen/qwen3.5-0.8b",
+    "google/diffusiongemma-26b-a4b-it"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "Hanzo AI",
+   "base": "https://api.hanzo.ai/v1",
+   "free": "truly_free",
+   "limits": "See provider; 50 requests/day (provider's published figure)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "hanzo/zen",
+    "zen-coder",
+    "zen-vl",
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "nvidia/nemotron-3.5-lightning-30b-a3b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "Inferbase",
+   "base": "https://api.inferbase.ai/v1",
+   "free": "truly_free",
+   "limits": "100 managed requests per day; $0.50 of managed model usage per day; 5,000 requests per month",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "openai-gpt-oss-120b",
+    "deepseek-v4-flash",
+    "qwen3-6-27b",
+    "google-gemma-4-31b-it"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "Kiosapi.id",
+   "base": "https://api.kiosapi.id/v1",
+   "free": "truly_free",
+   "limits": "5 requests/minute (free models); 50 requests/day per account shared across free models, reset 07:00 WIB",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "zai/glm-4.7-flash",
+    "google/gemma-4-26b",
+    "aisingapore/sea-lion-27b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": false,
+   "relay_watch": false
+  },
+  {
+   "name": "LLMTR",
+   "base": "https://llmtr.com/v1",
+   "free": "truly_free",
+   "limits": "Not published; lower allowance in an account's first 24h; Per-model daily allowance (e.g. 200K tokens/day on dated previews)",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "nvidia/nemotron-3.5-super-vl-free",
+    "qwen/qwen3.8-27b-free",
+    "evren/deepseek-v4.1-flash-tr",
+    "evren/glm-5.3-fp8",
+    "evren/gemma-4-31b",
+    "evren/qwen3.8-flash-next",
+    "lgai/k-exaone-2.5"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": false,
+   "relay_watch": true
+  },
+  {
+   "name": "Moark (Gitee AI)",
+   "base": "https://api.moark.com/v1",
+   "free": "truly_free",
+   "limits": "100 free calls/day per user (free experience access token)",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "deepseek-v4-flash-0731",
+    "GLM-5.3-Flash",
+    "qwen3.8-27b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": false,
+   "relay_watch": false
+  },
+  {
+   "name": "Zro (MoonMath)",
+   "base": "https://zro.moonmath.ai/v1",
+   "free": "truly_free",
+   "limits": "Daily usage allowance (amount not published); Resets every day (Flash models only)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-v4.1-flash"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "key",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "NLP Cloud",
+   "base": "https://api.nlpcloud.io/v1",
+   "free": "truly_free",
+   "limits": "Variable, very limited throughput; 2 parallel requests; See provider",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "gpt-oss-120b",
+    "finetuned-llama-3-70b",
+    "chatdolphin"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "http-404",
+   "ready_for_review": false,
+   "relay_watch": false
+  },
+  {
+   "name": "OrcaRouter",
+   "base": "https://api.orcarouter.ai/v1",
+   "free": "truly_free",
+   "limits": "10 RPM without top-up (Hy4 preview: 50 RPM); 50 requests/day without top-up (Hy4 preview: 250/day), reset at 00:00 UTC",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek/deepseek-v4.1-flash-free",
+    "deepseek/deepseek-v4-flash-free",
+    "z-ai/glm-5.3-flash-free",
+    "tencent/hy4-preview-free",
+    "tencent/hy3-free"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "Plugsky",
+   "base": "https://api.plugsky.com/v1",
+   "free": "truly_free",
+   "limits": "30 RPM; 500 requests/day (about 100/day for accounts created from 2 Nov 2026)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "plugsky-micro",
+    "plugsky-lite"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "Routeway",
+   "base": "https://api.routeway.ai/v1",
+   "free": "truly_free",
+   "limits": "5 RPM on :free models; 200 requests/day",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "minimax-m3.1-flash:free"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "SenseNova (SenseTime)",
+   "base": "https://token.sensenova.cn/v1",
+   "free": "truly_free",
+   "limits": "Not published (\\\"限时放量\\\" during public beta)",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "sensenova-6.8-flash-lite"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "key",
+   "ready_for_review": false,
+   "relay_watch": false
+  },
+  {
+   "name": "SimpleLLM",
+   "base": "https://api.simplellm.eu/v1",
+   "free": "truly_free",
+   "limits": "Account-specific (read via GET /v1/rate-limit); Free-model hourly/daily request and token allowances (values per account, not published)",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "free-Llama-3.1-8B-Instruct",
+    "free-gemma-4-E4B"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "key",
+   "ready_for_review": false,
+   "relay_watch": false
+  }
+ ],
+ "known": [
+  {
+   "name": "Agnes AI",
+   "base": "https://apihub.agnes-ai.com/v1",
+   "free": "truly_free",
+   "limits": "About 30 RPM per account (video 2 RPM), per third-party listings",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "agnes-3.0-flash",
+    "agnes-2.5-flash"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Aion Labs",
+   "base": "https://api.aionlabs.ai/v1",
+   "free": "truly_free",
+   "limits": "Not published (daily credit allowance); Daily free credit allowance (amount not published by Aion Labs)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "aion-labs/aion-2.0",
+    "aion-labs/aion-3.0-mini",
+    "aion-labs/aion-3.5-mini"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Qwen (Alibaba)",
+   "base": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+   "free": "trial_credits",
+   "limits": "60 RPM; Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "qwen3.8-flash",
+    "qwen3.7-plus",
+    "qwen3.8-max",
+    "qwen3.7-max"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Z.AI (GLM)",
+   "base": "https://api.z.ai/api/paas/v4",
+   "free": "truly_free",
+   "limits": "~1 request/second (Flash models); ~1,000 requests/day (Flash tier)",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "glm-4.6v-flash",
+    "glm-4.5-flash",
+    "glm-4.7-flash"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Baichuan AI",
+   "base": "https://api.baichuan-ai.com/v1",
+   "free": "trial_credits",
+   "limits": "See provider; See provider",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "Baichuan-M3-Plus",
+    "Baichuan-M3",
+    "Baichuan4-Turbo",
+    "Baichuan4-Air",
+    "Baichuan4",
+    "Baichuan3-Turbo-128k"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Baseten",
+   "base": "https://inference.baseten.co/v1",
+   "free": "trial_credits",
+   "limits": "15 RPM (Basic unverified); 120 RPM (Basic verified); may vary by model; See provider",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "zai-org/GLM-5.3",
+    "zai-org/GLM-5.3-Flash",
+    "deepseek-ai/DeepSeek-V4.1-Flash",
+    "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "moonshotai/Kimi-K3",
+    "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+    "openai/gpt-oss-120b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "BazaarLink",
+   "base": "https://api.bazaarlink.ai/v1",
+   "free": "truly_free",
+   "limits": "10 RPM (20 RPM with any credit), 2 concurrent requests; 60 weighted units/day (120 with credit), resets 00:00 UTC",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "qwen/qwen3.7-flash:free",
+    "nvidia/nemotron-3.5-lightning-free:free",
+    "deepseek/deepseek-v4-flash-0731free:free",
+    "stealth/glyph-cluster:free"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Zhipu BigModel (China)",
+   "base": "https://open.bigmodel.cn/api/paas/v4",
+   "free": "truly_free",
+   "limits": "Low concurrency on free Flash models (GLM-4.7-Flash reported at 1 concurrent request)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "glm-4.7-flash",
+    "glm-4.5-flash",
+    "glm-4-flash-250414",
+    "glm-4.6v-flash",
+    "glm-4.1v-thinking-flash",
+    "glm-4v-flash"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Bytez",
+   "base": "https://api.bytez.com/models/v2/openai/v1",
+   "free": "truly_free",
+   "limits": "1 concurrent request (open models); 10 requests/second (closed models); Credit-based ($1 every 4 weeks)",
+   "anonymous": false,
+   "verified": true,
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Cerebras",
+   "base": "https://api.cerebras.ai/v1",
+   "free": "trial_credits",
+   "limits": "5 RPM, 30K uncached / 90K total TPM, 1M tokens per hour and per day (Free Trial); 1M tokens/day",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "gpt-oss-120b",
+    "qwen-3.8-27b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "OVH AI Endpoints",
+   "base": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+   "free": "truly_free",
+   "limits": "2 RPM per IP per model (anonymous, free); 400 RPM with a key (pay-as-you-go); Unspecified",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "gpt-oss-120b",
+    "Qwen2.5-VL-72B-Instruct",
+    "Mistral-Small-3.2-24B-Instruct-2506",
+    "Meta-Llama-3_3-70B-Instruct",
+    "gpt-oss-20b",
+    "Qwen3.5-9B",
+    "Qwen3.5-397B-A17B",
+    "Qwen3.6-27B",
+    "Qwen3.8-27B",
+    "DeepSeek-V4.1-Flash-1017",
+    "qwen3.6-35b-a3b",
+    "gemma-4-26b-a4b"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Cloudflare Workers AI",
+   "base": "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1",
+   "free": "truly_free",
+   "limits": "Varies by model; 10,000 neurons/day",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "@cf/utter-project/eurollm-9b-it",
+    "@cf/swiss-ai/apertus-v1.5-8b",
+    "@cf/ibm-granite/granite-4.0-h-micro",
+    "@cf/aisingapore/gemma-sea-lion-v4-27b-it",
+    "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b",
+    "@cf/qwen/qwen2.5-coder-32b-instruct",
+    "@cf/qwen/qwq-32b",
+    "@cf/meta/llama-3.2-11b-vision-instruct",
+    "@cf/meta/llama-3.1-8b-instruct-fp8",
+    "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "@cf/nvidia/nemotron-3-120b-a12b",
+    "@cf/qwen/qwen3.8-27b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Cohere",
+   "base": "https://api.cohere.ai/compatibility/v1",
+   "free": "truly_free",
+   "limits": "20 requests/minute; 1,000 API calls/month (trial key)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "command-a-03-2025",
+    "command-a-translate-08-2025",
+    "command-a-vision-07-2025",
+    "north-mini-code-1.0",
+    "command-a-reasoning-08-2025",
+    "command-r-plus-08-2024",
+    "command-r-08-2024",
+    "command-r7b-12-2024",
+    "command-a-plus-05-2026",
+    "c4ai-aya-expanse-32b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Fireworks AI",
+   "base": "https://api.fireworks.ai/inference/v1",
+   "free": "trial_credits",
+   "limits": "10 RPM (no payment method) / up to 6,000 RPM (with card + credits); Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
+    "accounts/fireworks/models/minimax-m3",
+    "accounts/fireworks/models/gpt-oss-120b",
+    "accounts/fireworks/models/glm-5p3-flash",
+    "accounts/fireworks/models/glm-5p3",
+    "accounts/fireworks/models/deepseek-v4p1-flash",
+    "accounts/fireworks/models/kimi-k3"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Friendli AI",
+   "base": "https://inference.friendli.ai/v1",
+   "free": "trial_credits",
+   "limits": "Tier 0: adaptive (60 RPM from Tier 1); Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "zai-org/GLM-5.1",
+    "google/gemma-4-31B-it",
+    "zai-org/GLM-5.3-Flash"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Gonka Broker",
+   "base": "https://proxy.gonkabroker.com/v1",
+   "free": "truly_free",
+   "limits": "Network limits (see docs.gonkabroker.com Limits & Quotas); Monthly free token grant after SMS verification (does not accumulate)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "zai-org/GLM-5.3-Flash",
+    "deepseek-ai/DeepSeek-V4-Flash-0731",
+    "MiniMaxAI/MiniMax-M2.7"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Google AI Studio",
+   "base": "https://generativelanguage.googleapis.com/v1beta/openai",
+   "free": "truly_free",
+   "limits": "Varies by model (per-model limits are now shown only inside AI Studio); Varies by model (shown in AI Studio). Free: Gemini 4 Hydrogen, Gemini 3.x Flash / Flash-Lite and Gemma 4; Gemini 3.x Pro and the other Gemini 4 models are paid",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "gemini-3.8-flash",
+    "gemma-4-26b-a4b-it",
+    "gemma-4-31b-it",
+    "gemini-3-flash-preview",
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-4-hydrogen",
+    "gemini-3.1-pro-preview",
+    "gemini-2.5-pro",
+    "gemini-2.5-flash",
+    "gemini-2.5-flash-lite"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Groq",
+   "base": "https://api.groq.com/openai/v1",
+   "free": "truly_free",
+   "limits": "30 RPM; 8K TPM on most chat models (varies by model); 1,000 requests/day and 200K tokens/day on gpt-oss / Qwen (varies by model)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-20b"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Hetzner Inference API",
+   "base": "https://inference.hetzner.com/api/v1",
+   "free": "truly_free",
+   "limits": "10 requests, 4M input / 100K output tokens per 60s (per API key); No daily cap published (free while the API is experimental); a Hetzner account with billing details is required and Hetzner may ask for a card or ID to verify it",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "Qwen3.8-27B",
+    "Qwen/Qwen3.6-35B-A3B-FP8"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": true
+  },
+  {
+   "name": "Hyperbolic",
+   "base": "https://api.hyperbolic.ai/inference/v1",
+   "free": "trial_credits",
+   "limits": "300 requests/minute per API key; Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-v4-flash-0731",
+    "qwen3.8-27b",
+    "mimo-v2.6-flash",
+    "glm-5.3-flash",
+    "deepseek-v4.1-flash"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Inception Labs",
+   "base": "https://api.inceptionlabs.ai/v1",
+   "free": "trial_credits",
+   "limits": "1,000 RPM, 1M input tokens/min, 100K output tokens/min (Free Tier); No daily cap: one-time 100M token grant",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "mercury-3",
+    "mercury-2.5",
+    "mercury-2"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Jina AI (Embeddings / Reader API)",
+   "base": "https://api.jina.ai/v1",
+   "free": "trial_credits",
+   "limits": "Free key: 100 RPM, 100K TPM (embeddings); IP limit 10,000 req/60s; Token-based",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "jina-colbert-v2"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Kilo AI Gateway",
+   "base": "https://ai-gateway.kilo.ai/api/v1",
+   "free": "truly_free",
+   "limits": "200 requests/hour per IP on free models (anonymous use allowed); Default free models only",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "nvidia/nemotron-3.5-lightning:free",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "reflection/beam-free",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "kilo-auto/free",
+    "stealth/glyph-cluster",
+    "baidu/ernie-5.5-flash-preview:free",
+    "liquid/lfm-3-1.7b:free",
+    "particle-ai/particle-1:free",
+    "recursive/flint-v1.0:free"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "LLM.kiwi",
+   "base": "https://api.llm.kiwi/v1",
+   "free": "truly_free",
+   "limits": "Baseline rate limits (figures not published)",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "auto",
+    "minimax-m3",
+    "nemotron-3-ultra",
+    "nemotron-3-super",
+    "minimax-m2.5"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "MegaNova AI",
+   "base": "https://api.meganova.ai/v1",
+   "free": "truly_free",
+   "limits": "Tier 1 (free): 20-200 RPM; Tier 1: 50-500 free-model requests/day (varies by model)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "meganova-ai/manta-pro-1.0",
+    "meganova-ai/manta-flash-1.0",
+    "meganova-ai/manta-mini-1.0",
+    "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+    "Steelskull/L3.3-MS-Nevoria-70b",
+    "Sao10K/L3-70B-Euryale-v2.1",
+    "zai-org/GLM-4.7-Flash",
+    "Sao10K/L3-8B-Stheno-v3.2",
+    "BruhzWater/Sapphira-L3.3-70b-0.1",
+    "FallenMerick/MN-Violet-Lotus-12B"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Mixlayer",
+   "base": "https://models.mixlayer.ai/v1",
+   "free": "truly_free",
+   "limits": "Per-organization, per-model RPM/TPM (values shown in console only)",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "qwen/qwen3.5-4b-free"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "ModelScope",
+   "base": "https://api-inference.modelscope.cn/v1",
+   "free": "truly_free",
+   "limits": "Concurrency limited dynamically according to platform load; Counted in Magicubes: about 0.5, 1 or 2 per call depending on model size",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "Qwen/Qwen3.8-27B",
+    "nex-agi/Nex-N2.5-Pro",
+    "meituan-longcat/LongCat-Flash-Lite",
+    "PaddlePaddle/ERNIE-4.5-300B-A47B-PT",
+    "Shanghai_AI_Laboratory/Intern-S2-Preview",
+    "OpenGVLab/InternVL3_5-241B-A28B",
+    "ZhipuAI/GLM-4.7-Flash",
+    "stepfun-ai/Step-3.5-Flash",
+    "Qwen/Qwen3.5-122B-A10B",
+    "Qwen/Qwen3.5-35B-A3B",
+    "Qwen/Qwen3.5-27B",
+    "Qwen/Qwen3.8-Flash-Next"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Nous Portal",
+   "base": "https://inference-api.nousresearch.com/v1",
+   "free": "truly_free",
+   "limits": "Standard rate limits (figures not published); Free models only (no monthly credit)",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "stepfun/step-3.7-flash:free",
+    "upstage/solar-mini4:free",
+    "qwen/qwen4-max:free",
+    "meituan/longcat-2.5:free",
+    "tencent/hy4-flash:free"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Novita AI",
+   "base": "https://api.novita.ai/v3/openai",
+   "free": "trial_credits",
+   "limits": "60 RPM; Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "zai-org/glm-5.3",
+    "qwen/qwen3.8-27b",
+    "meta-llama/llama-3.3-70b-instruct"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "NVIDIA NIM",
+   "base": "https://integrate.api.nvidia.com/v1",
+   "free": "truly_free",
+   "limits": "~40 RPM (varies per model, not published); -",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "z-ai/glm-5.3-flash",
+    "nvidia/riva-translate-4b-instruct-v2",
+    "nvidia/cosmos-reason2-8b",
+    "meta/muse-glimmer-30b",
+    "google/gemma-3-12b-it",
+    "nvidia/nemotron-3.5-bolt-e4b",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "google/gemma-4-31b-it",
+    "minimaxai/minimax-m3.1-flash",
+    "mistralai/mistral-large-4-1t-a52b",
+    "stepfun-ai/step-5-preview",
+    "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "OpenRouter",
+   "base": "https://openrouter.ai/api/v1",
+   "free": "truly_free",
+   "limits": "20 requests/minute; 50 requests/day (up to 1000 with $10 topup)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "google/gemma-4-31b-it:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "recursive/flint-v1.0:free",
+    "nvidia/nemotron-3.5-super-vl:free",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "google/gemma-4-26b-a4b-it:free",
+    "cohere/north-mini-code:free",
+    "dots-studio/dots-3-note-preview:free",
+    "nvidia/nemotron-3.5-lightning:free",
+    "baidu/ernie-5.5-flash-preview:free",
+    "inclusionai/ling-3.2-flash:free",
+    "liquid/lfm-3-1.7b:free"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "OpenTyphoon (Typhoon API)",
+   "base": "https://api.opentyphoon.ai/v1",
+   "free": "truly_free",
+   "limits": "5 requests/second, 200 RPM (text models); 20 RPM for OCR; No daily cap published",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "typhoon-v2.5-30b-a3b-instruct"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Pollinations.ai",
+   "base": "https://gen.pollinations.ai/v1",
+   "free": "truly_free",
+   "limits": "API key required (anonymous access removed); no card; Free usage paid from Quest Pollen earned in the dashboard",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "openai/gpt-oss-20b",
+    "mistralai/mistral-large-3",
+    "moonshotai/kimi-k2.6",
+    "z-ai/glm-5.3-flash",
+    "deepseek/deepseek-v4-flash"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Requesty",
+   "base": "https://router.requesty.ai/v1",
+   "free": "truly_free",
+   "limits": "20 RPM on free models (60 RPM for paying orgs); 200 requests/day (new orgs) / 1,000/day (paying orgs), shared across free models",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "google/gemma-4-31b-it",
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+    "nvidia/nemotron-3-nano-30b-a3b",
+    "mistral/leanstral-1-5",
+    "nvidia/muse-glimmer-30b",
+    "novita/ling-3.1-flash",
+    "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "nvidia/nemotron-3-ultra-550b-a55b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Runcrate (free inference)",
+   "base": "https://api.runcrate.ai/v1",
+   "free": "truly_free",
+   "limits": "See provider; See provider",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-ai/DeepSeek-V4.1-Flash",
+    "zai-org/GLM-5.3-Flash",
+    "zai-org/GLM-5.3",
+    "openai/gpt-oss-120b",
+    "Qwen/Qwen3.8-Flash"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Sarvam AI",
+   "base": "https://api.sarvam.ai/v1",
+   "free": "trial_credits",
+   "limits": "Not published (higher on Enterprise); Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "sarvam-105b",
+    "sarvam-105b-conversations"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Scaleway Generative APIs",
+   "base": "https://api.scaleway.ai/v1",
+   "free": "trial_credits",
+   "limits": "Organization quota in tokens/minute (see console); Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "gpt-oss-120b",
+    "voxtral-small-24b-2507",
+    "holo2-30b-a3b",
+    "pixtral-12b-2409",
+    "gemma-3-27b-it",
+    "qwen3-coder-30b-a3b-instruct",
+    "devstral-2-123b-instruct-2512",
+    "deepseek-v4.1-flash-1017",
+    "qwen3-235b-a22b-instruct-2507",
+    "glm-5.3",
+    "gemma-4-26b-a4b-it",
+    "qwen3.6-35b-a3b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "SEA-LION API",
+   "base": "https://api.sea-lion.ai/v1",
+   "free": "truly_free",
+   "limits": "10 requests/minute per user (increase on request: sealion@aisingapore.org)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+    "aisingapore/Llama-SEA-LION-v3.5-70B-R"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "SiliconFlow",
+   "base": "https://api.siliconflow.cn/v1",
+   "free": "truly_free",
+   "limits": "Fixed limits on free models, shown in the console after login; Not published on the public site",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "THUDM/GLM-Z1-9B-0414",
+    "Qwen/Qwen2.5-7B-Instruct",
+    "XingChenAGI/Xing4.0-29B",
+    "THUDM/GLM-4-9B-0414",
+    "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+    "Qwen/Qwen3.5-4B",
+    "Qwen/Qwen3-8B"
+   ],
+   "sources": [
+    "mnfst",
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Token Harbor",
+   "base": "https://tokenharbor.ai/v1",
+   "free": "truly_free",
+   "limits": "60 requests/min and 1,800/hour per account (100/min, 3,000/hour per IP); Free allowance, resets on a rolling 7-day period",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-v4.1-flash:free",
+    "mimo-v2.6-flash:free",
+    "th-rudder"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Upstage",
+   "base": "https://api.upstage.ai/v1",
+   "free": "trial_credits",
+   "limits": "Per-second limits by usage tier (see upstage.ai/pricing); Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Vercel AI Gateway",
+   "base": "https://ai-gateway.vercel.sh/v1",
+   "free": "truly_free",
+   "limits": "Lower per-model limits than the paid tier (429 on excess); $5 monthly credit; Free Tier eligible models only",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "nvidia/nemotron-3.5-lightning-free",
+    "meta/llama-3.3-70b",
+    "minimax/minimax-m3.1-flash",
+    "zai/glm-4.7-flash",
+    "google/gemini-2.5-flash",
+    "openai/gpt-oss-120b",
+    "reflection/beam-free",
+    "humansand/ampersand-v0.1",
+    "recursive/flint-v1.0",
+    "stealth/glyph-cluster"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Volcengine Ark (ByteDance Doubao)",
+   "base": "https://ark.cn-beijing.volces.com/api/v3",
+   "free": "trial_credits",
+   "limits": "Up to 500 RPM and 1M TPM for the listed models (not guaranteed); See provider",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "doubao-seed-2-1-pro-260915",
+    "doubao-seed-2-1-turbo-260628",
+    "doubao-seed-evolving"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "iFlytek Spark Lite",
+   "base": "https://spark-api-open.xf-yun.com/v1",
+   "free": "truly_free",
+   "limits": "Not published on the HTTP doc; Not published (Lite is free)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "lite"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  }
+ ],
+ "rejected": [
+  {
+   "name": "AIHubMix (free models)",
+   "base": "https://aihubmix.com/v1",
+   "free": "truly_free",
+   "limits": "5 RPM per account on most *-free routes; 100 requests/day and 1M tokens/day per account (500 RPD on some, e.g. glm-4.7-flash-free, coding-minimax-m3-free)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "coding-glm-5.3-free",
+    "coding-glm-5.3-flash-free",
+    "coding-kimi-k3-free",
+    "coding-minimax-m3-free",
+    "xiaomi-mimo-v2.6-pro-free",
+    "nemotron-3-ultra-550b-a55b-free",
+    "gemma-4-31b-it-free",
+    "glm-4.7-flash-free"
+   ],
+   "why": "решено раньше: перепродавец; бесплатные маршруты похожи на раздачу подписок coding plan (разбор 04.12.2026)",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Cerebrium",
+   "base": "https://api.cortex.cerebrium.ai/v4",
+   "free": "trial_credits",
+   "limits": "Pay-per-second compute; Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "CheapLLM",
+   "base": "https://cheapllm.shop/v1",
+   "free": "truly_free",
+   "limits": "No per-key RPM/TPM cap; one request at a time per account; See provider",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-v4.1-flash-1017"
+   ],
+   "why": "решено раньше: бета закончилась, с 09.12 платно, оператор не указан (разбор 04.12.2026)",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Dahl Inference",
+   "base": "https://inference.dahl.global/v1",
+   "free": "trial_credits",
+   "limits": "No daily cap: one-time 100M token promotion",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "zai-org/GLM-5.3-Flash",
+    "MiniMaxAI/MiniMax-M2.7",
+    "deepseek-ai/DeepSeek-V4-Flash-0731"
+   ],
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "HPC-AI Model APIs",
+   "base": "https://api.hpc-ai.com/inference/v1",
+   "free": "trial_credits",
+   "limits": "Credit-based",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "moonshotai/kimi-k2.7-code"
+   ],
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Kado",
+   "base": "https://api.kado.so/v1",
+   "free": "truly_free",
+   "limits": "60 requests/min and 5 concurrent requests per end user; 1,000 requests per end user per UTC day (routed to overflow after 200)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "kado",
+    "kado-overflow"
+   ],
+   "why": "реклама в ответах",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "LLM7.io",
+   "base": "https://api.llm7.io/v1",
+   "free": "listed",
+   "anonymous": false,
+   "verified": true,
+   "why": "решено раньше: условия LLM7 запрещают встраивание и перепродажу без письменного разрешения; бесплатного доступа без ключа больше нет (проверено 04.12.2026)",
+   "sources": [
+    "mnfst"
+   ]
+  },
+  {
+   "name": "Regolo.ai",
+   "base": "https://api.regolo.ai/v1",
+   "free": "trial_credits",
+   "limits": "Not published (trial); 1M tokens per day during the 30-day trial",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "gpt-oss-120b",
+    "qwen3.8-27b",
+    "gemma4-31b",
+    "glm5.2",
+    "mistral-small-4-119b",
+    "apertus-70b"
+   ],
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Replicate",
+   "base": "https://api.replicate.com/v1",
+   "free": "trial_credits",
+   "limits": "Varies by model; Credit-based",
+   "anonymous": false,
+   "verified": true,
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Sail Research",
+   "base": "https://api.sailresearch.com/v1",
+   "free": "trial_credits",
+   "limits": "Not published for Free plan (most relaxed on flex window); Credit-based",
+   "anonymous": false,
+   "verified": false,
+   "models": [
+    "moonshotai/Kimi-K3",
+    "zai-org/GLM-5.3",
+    "zai-org/GLM-5.3-Flash",
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "deepseek-ai/DeepSeek-V4-Pro-0813",
+    "google/gemma-4-31B-it"
+   ],
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Tencent Cloud TokenHub",
+   "base": "https://tokenhub-intl.tencentcloudmaas.com/v1",
+   "free": "trial_credits",
+   "limits": "Credit-based",
+   "anonymous": false,
+   "verified": false,
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "AMD Token Lab",
+   "base": "https://api.tokenlab.amd.com/v1",
+   "free": "trial_credits",
+   "limits": "20 requests/minute per key; None specified",
+   "anonymous": false,
+   "verified": true,
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "UncensoredLabs",
+   "base": "https://uncensoredlabs.dev/v1",
+   "free": "trial_credits",
+   "limits": "Not published (HTTP 429 with Retry-After when limited); No daily quota published",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-v4.1-flash-fast",
+    "deepseek-v4.1-flash-1017-abliterated",
+    "deepseek-v4.1-flash-abliterated-fast",
+    "minimax-m3.1-flash",
+    "kimi-k3.1-pro",
+    "kimi-k3.1-pro-abliterated",
+    "glm-5.3-abliterated",
+    "glm-5.3-flash-abliterated"
+   ],
+   "why": "снятые защиты модели",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Voyage AI (embeddings & rerankers)",
+   "base": "https://api.voyageai.com/v1",
+   "free": "trial_credits",
+   "limits": "Reduced until a payment method is added (Tier 1 = 2000 RPM, 2M-16M TPM); Token-based",
+   "anonymous": false,
+   "verified": true,
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  }
+ ],
+ "feed_events": []
+}
