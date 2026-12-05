@@ -1,5 +1,5 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "https://openrouter.ai/api/v1/models (price 0)",
  "models": [
   {
@@ -57,6 +57,10 @@
   {
    "id": "scaledown/toolcall:free",
    "ctx": 1000000
+  },
+  {
+   "id": "stealth/tinsel-alpha",
+   "ctx": 1048576
   },
   {
    "id": "~recursive/flint-latest:free",
