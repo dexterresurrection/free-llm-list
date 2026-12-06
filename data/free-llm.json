@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -159,6 +159,25 @@
     "deepseek-v4-flash",
     "qwen3-6-27b",
     "google-gemma-4-31b-it"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "Inpherio",
+   "base": "https://inpherio.co.uk/v1",
+   "free": "truly_free",
+   "limits": "Up to 50 calls/hour per model (each model has its own limit); one free request at a time; Up to 100 free calls/day across all free models",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "qwen3.5:2b",
+    "qwen3.5:0.8b",
+    "granite3.3:2b"
    ],
    "sources": [
     "nejib1"

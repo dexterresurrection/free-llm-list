@@ -1,8 +1,8 @@
-# Монитор бесплатных моделей — 2026-12-05
+# Монитор бесплатных моделей — 2026-12-06
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
-## Новые кандидаты, готовые к проверке (11)
+## Новые кандидаты, готовые к проверке (12)
 
 | Сервис | Base URL | Бесплатно | Лимиты | Без ключа | Ленты | /models |
 |---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | open |
 | Hanzo AI | https://api.hanzo.ai/v1 | truly_free | See provider; 50 requests/day (provider's published figure) |  | nejib1 | open |
 | Inferbase | https://api.inferbase.ai/v1 | truly_free | 100 managed requests per day; $0.50 of managed model usage per day; 5,000 reques |  | nejib1 | open |
+| Inpherio 🆕 | https://inpherio.co.uk/v1 | truly_free | Up to 50 calls/hour per model (each model has its own limit); one free request a |  | nejib1 | open |
 | Zro (MoonMath) | https://zro.moonmath.ai/v1 | truly_free | Daily usage allowance (amount not published); Resets every day (Flash models onl |  | nejib1 | key |
 | OrcaRouter | https://api.orcarouter.ai/v1 | truly_free | 10 RPM without top-up (Hy4 preview: 50 RPM); 50 requests/day without top-up (Hy4 |  | nejib1 | open |
 | Plugsky | https://api.plugsky.com/v1 | truly_free | 30 RPM; 500 requests/day (about 100/day for accounts created from 2 Nov 2026) |  | nejib1 | open |
