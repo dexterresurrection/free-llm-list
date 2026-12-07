@@ -1,11 +1,7 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "https://openrouter.ai/api/v1/models (price 0)",
  "models": [
-  {
-   "id": "baidu/ernie-5.5-flash-preview:free",
-   "ctx": 1024000
-  },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
    "ctx": 262144

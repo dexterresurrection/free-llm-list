@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -10,7 +10,6 @@
    "anonymous": false,
    "verified": true,
    "models": [
-    "koboldcpp/gemma-4-E4B-it",
     "koboldcpp/Qwen3-4B",
     "koboldcpp/Llama-3.2-1B-Instruct",
     "koboldcpp/L3-8B-Stheno-v3.2",
@@ -180,6 +179,7 @@
     "granite3.3:2b"
    ],
    "sources": [
+    "mnfst",
     "nejib1"
    ],
    "models_endpoint": "open",
@@ -947,7 +947,6 @@
     "stepfun/step-3.7-flash:free",
     "upstage/solar-mini4:free",
     "qwen/qwen4-max:free",
-    "meituan/longcat-2.5:free",
     "tencent/hy4-flash:free"
    ],
    "sources": [
@@ -1286,6 +1285,25 @@
   }
  ],
  "rejected": [
+  {
+   "name": "AetherComputee",
+   "base": "https://api.aethercomputee.com/v1",
+   "free": "truly_free",
+   "limits": "30 RPM, 20-30 concurrent requests; 5M tokens per day (claimed manually in the console); claude-fable-5.2 limited to 20 requests/day",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-v4.1-flash",
+    "glm-5.3-flash",
+    "mimo-2.6-flash",
+    "gpt-6-luna",
+    "claude-fable-5.2"
+   ],
+   "why": "«бесплатные» закрытые модели у посредника",
+   "sources": [
+    "nejib1"
+   ]
+  },
   {
    "name": "AIHubMix (free models)",
    "base": "https://aihubmix.com/v1",
