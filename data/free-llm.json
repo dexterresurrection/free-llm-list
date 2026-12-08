@@ -1,27 +1,7 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
-  {
-   "name": "AI Horde (OpenAI-compatible front)",
-   "base": "https://oai.aihorde.net/v1",
-   "free": "truly_free",
-   "limits": "Queue-based; anonymous requests have the lowest priority, registered users earn kudos for priority; No fixed cap (volunteer capacity)",
-   "anonymous": false,
-   "verified": true,
-   "models": [
-    "koboldcpp/Qwen3-4B",
-    "koboldcpp/Llama-3.2-1B-Instruct",
-    "koboldcpp/L3-8B-Stheno-v3.2",
-    "koboldcpp/Rocinante-XL-16B-v1"
-   ],
-   "sources": [
-    "nejib1"
-   ],
-   "models_endpoint": "open",
-   "ready_for_review": true,
-   "relay_watch": false
-  },
   {
    "name": "AMD Radeon Cloud (Token Factory)",
    "base": "https://developer.amd.com.cn/radeon/api/v1",
@@ -387,6 +367,25 @@
    "models": [
     "agnes-3.0-flash",
     "agnes-2.5-flash"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "AI Horde (OpenAI-compatible front)",
+   "base": "https://oai.aihorde.net/v1",
+   "free": "truly_free",
+   "limits": "Queue-based; anonymous requests have the lowest priority, registered users earn kudos for priority; No fixed cap (volunteer capacity)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "koboldcpp/Qwen3-4B",
+    "koboldcpp/Llama-3.2-1B-Instruct",
+    "koboldcpp/L3-8B-Stheno-v3.2",
+    "koboldcpp/Rocinante-XL-16B-v1"
    ],
    "sources": [
     "nejib1"

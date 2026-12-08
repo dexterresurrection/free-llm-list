@@ -1,12 +1,11 @@
-# Монитор бесплатных моделей — 2026-12-07
+# Монитор бесплатных моделей — 2026-12-08
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
-## Новые кандидаты, готовые к проверке (12)
+## Новые кандидаты, готовые к проверке (11)
 
 | Сервис | Base URL | Бесплатно | Лимиты | Без ключа | Ленты | /models |
 |---|---|---|---|---|---|---|
-| AI Horde (OpenAI-compatible front) | https://oai.aihorde.net/v1 | truly_free | Queue-based; anonymous requests have the lowest priority, registered users earn  |  | nejib1 | open |
 | AMD Radeon Cloud (Token Factory) | https://developer.amd.com.cn/radeon/api/v1 | truly_free | 20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests pe |  | nejib1 | key |
 | AxForge | https://api.axforge.ai/v1 | truly_free | 120 calls/minute per key for each kind of call; 1 concurrent call on free accoun |  | mnfst, nejib1 | key |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
