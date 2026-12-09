@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -749,23 +749,6 @@
    "grey": false
   },
   {
-   "name": "Hetzner Inference API",
-   "base": "https://inference.hetzner.com/api/v1",
-   "free": "truly_free",
-   "limits": "10 requests, 4M input / 100K output tokens per 60s (per API key); No daily cap published (free while the API is experimental); a Hetzner account with billing details is required and Hetzner may ask for a card or ID to verify it",
-   "anonymous": false,
-   "verified": false,
-   "models": [
-    "Qwen3.8-27B",
-    "Qwen/Qwen3.6-35B-A3B-FP8"
-   ],
-   "sources": [
-    "nejib1"
-   ],
-   "in_catalog": true,
-   "grey": true
-  },
-  {
    "name": "Hyperbolic",
    "base": "https://api.hyperbolic.ai/inference/v1",
    "free": "trial_credits",
@@ -1321,6 +1304,27 @@
     "glm-4.7-flash-free"
    ],
    "why": "решено раньше: перепродавец; бесплатные маршруты похожи на раздачу подписок coding plan (разбор 04.12.2026)",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "BF16",
+   "base": "https://api.bf16.ai/v1",
+   "free": "trial_credits",
+   "limits": "180 requests/minute, 3 concurrent requests; See provider",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek/deepseek-v4.1-flash-uncensored",
+    "deepseek/deepseek-v4.1-flash-uncensored-fast",
+    "bf16/deepseek-v4.1-flash-1017-exl3-2.5bpw",
+    "zai-org/glm-5.3-flash-uncensored",
+    "zai-org/glm-5.3-uncensored",
+    "moonshotai/kimi-k3.1-pro-uncensored",
+    "qwen/qwen4-35b-a3b-uncensored"
+   ],
+   "why": "снятые защиты модели",
    "sources": [
     "nejib1"
    ]

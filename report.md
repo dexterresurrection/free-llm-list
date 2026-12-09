@@ -1,4 +1,4 @@
-# Монитор бесплатных моделей — 2026-12-08
+# Монитор бесплатных моделей — 2026-12-09
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
@@ -28,20 +28,17 @@
 - SenseNova (SenseTime) — https://token.sensenova.cn/v1 (nejib1, /models: key)
 - SimpleLLM — https://api.simplellm.eu/v1 (nejib1, /models: key)
 
-## У нас в сером списке, а ленты считают бесплатным — перепроверить
-
-- Hetzner Inference API (hetzner): 10 requests, 4M input / 100K output tokens per 60s (per API key); No daily cap published (free while the API is experimental); a Hetzner account with billing details is required and Hetzner may ask for a card or ID to verify it
-
 ## OpenRouter: бесплатные модели
 
-Есть у сервиса, нет у нас: google/gemma-4-26b-a4b-it:free, google/lyria-3-clip-preview, google/lyria-3-pro-preview, liquid/lfm-3-1.7b:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, openrouter/free, particle-ai/particle-1:free, recursive/flint-v1.1:free, scaledown/toolcall:free, stealth/tinsel-alpha, ~recursive/flint-latest:free
+Есть у сервиса, нет у нас: google/gemma-4-26b-a4b-it:free, google/lyria-3-clip-preview, google/lyria-3-pro-preview, liquid/lfm-3-1.7b:free, meta/muse-ember-1.1:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, openrouter/free, particle-ai/particle-1:free, recursive/flint-v1.1:free, scaledown/toolcall:free, ~recursive/flint-latest:free
 
 Есть у нас, бесплатно у сервиса больше нет: —
 
-## Отказы (15)
+## Отказы (16)
 
 - AetherComputee — «бесплатные» закрытые модели у посредника
 - AIHubMix (free models) — решено раньше: перепродавец; бесплатные маршруты похожи на раздачу подписок coding plan (разбор 04.12.2026)
+- BF16 — снятые защиты модели
 - Cerebrium — разовый пробный объём, а не постоянный бесплатный тариф
 - CheapLLM — решено раньше: бета закончилась, с 09.12 платно, оператор не указан (разбор 04.12.2026)
 - Dahl Inference — разовый пробный объём, а не постоянный бесплатный тариф

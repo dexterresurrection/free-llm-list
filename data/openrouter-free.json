@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "https://openrouter.ai/api/v1/models (price 0)",
  "models": [
   {
@@ -21,6 +21,10 @@
   {
    "id": "liquid/lfm-3-1.7b:free",
    "ctx": 262144
+  },
+  {
+   "id": "meta/muse-ember-1.1:free",
+   "ctx": 1048576
   },
   {
    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -53,10 +57,6 @@
   {
    "id": "scaledown/toolcall:free",
    "ctx": 1000000
-  },
-  {
-   "id": "stealth/tinsel-alpha",
-   "ctx": 1048576
   },
   {
    "id": "~recursive/flint-latest:free",
