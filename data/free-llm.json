@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {

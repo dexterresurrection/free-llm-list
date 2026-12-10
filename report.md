@@ -1,4 +1,4 @@
-# Монитор бесплатных моделей — 2026-12-09
+# Монитор бесплатных моделей — 2026-12-10
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
@@ -30,7 +30,7 @@
 
 ## OpenRouter: бесплатные модели
 
-Есть у сервиса, нет у нас: google/gemma-4-26b-a4b-it:free, google/lyria-3-clip-preview, google/lyria-3-pro-preview, liquid/lfm-3-1.7b:free, meta/muse-ember-1.1:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, openrouter/free, particle-ai/particle-1:free, recursive/flint-v1.1:free, scaledown/toolcall:free, ~recursive/flint-latest:free
+Есть у сервиса, нет у нас: google/gemma-4-26b-a4b-it:free, google/lyria-3-clip-preview, google/lyria-3-pro-preview, liquid/lfm-3-1.7b:free, meta/muse-ember-1.1:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, openrouter/free, recursive/flint-v1.1:free, scaledown/toolcall:free, ~recursive/flint-latest:free
 
 Есть у нас, бесплатно у сервиса больше нет: —
 
