@@ -1,8 +1,8 @@
-# Монитор бесплатных моделей — 2026-12-10
+# Монитор бесплатных моделей — 2026-12-11
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
-## Новые кандидаты, готовые к проверке (11)
+## Новые кандидаты, готовые к проверке (12)
 
 | Сервис | Base URL | Бесплатно | Лимиты | Без ключа | Ленты | /models |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@
 | OrcaRouter | https://api.orcarouter.ai/v1 | truly_free | 10 RPM without top-up (Hy4 preview: 50 RPM); 50 requests/day without top-up (Hy4 |  | nejib1 | open |
 | Plugsky | https://api.plugsky.com/v1 | truly_free | 30 RPM; 500 requests/day (about 100/day for accounts created from 2 Nov 2026) |  | nejib1 | open |
 | Routeway | https://api.routeway.ai/v1 | truly_free | 5 RPM on :free models; 200 requests/day |  | nejib1 | open |
+| Vaaya 🆕 | https://vaaya.ai/api/llm/v1 | truly_free | 30 requests per minute; 200,000 tokens per day, shared across free models |  | nejib1 | open |
 
 ## Остальные новые (одна лента без проверки, адрес не отвечает или непроверенный релей): 7
 
