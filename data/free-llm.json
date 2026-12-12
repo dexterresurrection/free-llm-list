@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -122,8 +122,8 @@
    "sources": [
     "nejib1"
    ],
-   "models_endpoint": "open",
-   "ready_for_review": true,
+   "models_endpoint": "dead",
+   "ready_for_review": false,
    "relay_watch": false
   },
   {
@@ -144,6 +144,23 @@
    ],
    "models_endpoint": "open",
    "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "Inola",
+   "base": "https://api.inola.ai/v1/infer",
+   "free": "truly_free",
+   "limits": "Not specified; Not specified",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "decider-mini"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "http-404",
+   "ready_for_review": false,
    "relay_watch": false
   },
   {
@@ -370,6 +387,7 @@
     "openai/gpt-oss-20b:free"
    ],
    "sources": [
+    "mnfst",
     "nejib1"
    ],
    "models_endpoint": "open",
@@ -1300,6 +1318,25 @@
     "claude-fable-5.2"
    ],
    "why": "«бесплатные» закрытые модели у посредника",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Architect Inference",
+   "base": "https://router.inference.ai.exchange/v1",
+   "free": "trial_credits",
+   "limits": "50 requests/day on zero-priced offers, when available (resets 00:00 UTC); 50 requests/day on zero-priced offers",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "gpt-oss-120b",
+    "deepseek-v4.1-flash",
+    "qwen3.8-27b",
+    "glm-5.3-flash",
+    "aplomb-1"
+   ],
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
    "sources": [
     "nejib1"
    ]
