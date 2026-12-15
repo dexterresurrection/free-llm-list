@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -97,6 +97,29 @@
     "google/gemma4-26b-a4b-it",
     "qwen/qwen3.5-0.8b",
     "google/diffusiongemma-26b-a4b-it"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "GrexLabs",
+   "base": "https://www.grexlabs.in/api/v1",
+   "free": "truly_free",
+   "limits": "Unlimited (fair use); No daily counter",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "auto:free",
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "deepseek/deepseek-v4:free",
+    "moonshotai/kimi-k4:free",
+    "google/gemma-4-31b-it:free",
+    "baidu/ernie-5.5-flash-preview:free",
+    "nvidia/nemotron-3.5-super-vl:free"
    ],
    "sources": [
     "nejib1"

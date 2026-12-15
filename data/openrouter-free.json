@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "https://openrouter.ai/api/v1/models (price 0)",
  "models": [
   {
@@ -55,8 +55,16 @@
    "ctx": 1000000
   },
   {
+   "id": "z-ai/glm-5.3:free",
+   "ctx": 1048576
+  },
+  {
    "id": "~recursive/flint-latest:free",
    "ctx": 262144
+  },
+  {
+   "id": "~z-ai/glm-latest:free",
+   "ctx": 1048576
   }
  ]
 }

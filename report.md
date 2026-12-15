@@ -1,8 +1,8 @@
-# Монитор бесплатных моделей — 2026-12-14
+# Монитор бесплатных моделей — 2026-12-15
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
-## Новые кандидаты, готовые к проверке (12)
+## Новые кандидаты, готовые к проверке (13)
 
 | Сервис | Base URL | Бесплатно | Лимиты | Без ключа | Ленты | /models |
 |---|---|---|---|---|---|---|
@@ -10,6 +10,7 @@
 | AxForge | https://api.axforge.ai/v1 | truly_free | 120 calls/minute per key for each kind of call; 1 concurrent call on free accoun |  | mnfst, nejib1 | key |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
 | VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | open |
+| GrexLabs 🆕 | https://www.grexlabs.in/api/v1 | truly_free | Unlimited (fair use); No daily counter |  | nejib1 | open |
 | Hanzo AI | https://api.hanzo.ai/v1 | truly_free | See provider; 50 requests/day (provider's published figure) |  | nejib1 | open |
 | Inferbase | https://api.inferbase.ai/v1 | truly_free | 100 managed requests per day; $0.50 of managed model usage per day; 5,000 reques |  | nejib1 | open |
 | Inpherio | https://inpherio.co.uk/v1 | truly_free | Up to 50 calls/hour per model (each model has its own limit); one free request a |  | mnfst, nejib1 | open |
@@ -32,7 +33,7 @@
 
 ## OpenRouter: бесплатные модели
 
-Есть у сервиса, нет у нас: google/gemma-4-26b-a4b-it:free, google/lyria-3-clip-preview, google/lyria-3-pro-preview, liquid/lfm-3-1.7b:free, meta/muse-ember-1.1:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, openrouter/free, recursive/flint-v1.1:free, scaledown/toolcall:free, ~recursive/flint-latest:free
+Есть у сервиса, нет у нас: google/gemma-4-26b-a4b-it:free, google/lyria-3-clip-preview, google/lyria-3-pro-preview, liquid/lfm-3-1.7b:free, meta/muse-ember-1.1:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, openrouter/free, recursive/flint-v1.1:free, scaledown/toolcall:free, z-ai/glm-5.3:free, ~recursive/flint-latest:free, ~z-ai/glm-latest:free
 
 Есть у нас, бесплатно у сервиса больше нет: —
 
