@@ -1,4 +1,4 @@
-# Монитор бесплатных моделей — 2026-12-17
+# Монитор бесплатных моделей — 2026-12-18
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
