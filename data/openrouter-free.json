@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "https://openrouter.ai/api/v1/models (price 0)",
  "models": [
   {
@@ -45,6 +45,10 @@
   {
    "id": "openrouter/free",
    "ctx": 200000
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "ctx": 1048576
   },
   {
    "id": "recursive/flint-v1.1:free",
