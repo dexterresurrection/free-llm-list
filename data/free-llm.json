@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -353,8 +353,8 @@
    "sources": [
     "nejib1"
    ],
-   "models_endpoint": "open",
-   "ready_for_review": true,
+   "models_endpoint": "dead",
+   "ready_for_review": false,
    "relay_watch": false
   },
   {
@@ -794,10 +794,10 @@
     "gemini-3.5-flash-lite",
     "gemini-3.6-flash",
     "gemini-4-hydrogen",
+    "gemini-helium",
     "gemini-3.1-pro-preview",
     "gemini-2.5-pro",
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite"
+    "gemini-2.5-flash"
    ],
    "sources": [
     "nejib1"
@@ -1096,6 +1096,28 @@
    "verified": true,
    "models": [
     "typhoon-v2.5-30b-a3b-instruct"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "in_catalog": true,
+   "grey": false
+  },
+  {
+   "name": "Poixe AI",
+   "base": "https://api.poixe.com/v1",
+   "free": "truly_free",
+   "limits": "Large-model group: 2 RPM; small-model group: 20 RPM; Large group 5 requests/day (20 after a top-up); small group 50 requests/day (1,000 after a top-up)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "gpt-4o-mini:free",
+    "gpt-4.1-mini:free",
+    "gpt-4.1-nano:free",
+    "gpt-5-mini:free",
+    "gpt-oss-120b:free",
+    "gpt-oss-20b:free",
+    "claude-3-5-haiku-20241022:free"
    ],
    "sources": [
     "nejib1"
