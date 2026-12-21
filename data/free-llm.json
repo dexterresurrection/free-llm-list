@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -158,8 +158,8 @@
    "sources": [
     "nejib1"
    ],
-   "models_endpoint": "open",
-   "ready_for_review": true,
+   "models_endpoint": "dead",
+   "ready_for_review": false,
    "relay_watch": false
   },
   {
@@ -353,8 +353,8 @@
    "sources": [
     "nejib1"
    ],
-   "models_endpoint": "dead",
-   "ready_for_review": false,
+   "models_endpoint": "open",
+   "ready_for_review": true,
    "relay_watch": false
   },
   {
@@ -819,44 +819,6 @@
    ],
    "sources": [
     "mnfst",
-    "nejib1"
-   ],
-   "in_catalog": true,
-   "grey": false
-  },
-  {
-   "name": "Hyperbolic",
-   "base": "https://api.hyperbolic.ai/inference/v1",
-   "free": "trial_credits",
-   "limits": "300 requests/minute per API key; Credit-based",
-   "anonymous": false,
-   "verified": true,
-   "models": [
-    "deepseek-v4-flash-0731",
-    "qwen3.8-27b",
-    "mimo-v2.6-flash",
-    "glm-5.3-flash",
-    "deepseek-v4.1-flash"
-   ],
-   "sources": [
-    "nejib1"
-   ],
-   "in_catalog": true,
-   "grey": false
-  },
-  {
-   "name": "Inception Labs",
-   "base": "https://api.inceptionlabs.ai/v1",
-   "free": "trial_credits",
-   "limits": "1,000 RPM, 1M input tokens/min, 100K output tokens/min (Free Tier); No daily cap: one-time 100M token grant",
-   "anonymous": false,
-   "verified": true,
-   "models": [
-    "mercury-3",
-    "mercury-2.5",
-    "mercury-2"
-   ],
-   "sources": [
     "nejib1"
    ],
    "in_catalog": true,
@@ -1483,6 +1445,27 @@
     "deepseek-ai/DeepSeek-V4-Flash-0731"
    ],
    "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Hackrouter",
+   "base": "https://api.hackrouter.ai/v1",
+   "free": "trial_credits",
+   "limits": "See provider; None (one-time credit)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-v4.1-flash",
+    "deepseek-v4.1-flash-uncensored",
+    "glm-5.3-flash",
+    "glm-5.3-uncensored",
+    "kimi-k3.1-pro",
+    "kimi-k3.1-pro-uncensored",
+    "qwen4-35b-uncensored"
+   ],
+   "why": "снятые защиты модели",
    "sources": [
     "nejib1"
    ]
