@@ -1,29 +1,29 @@
-# Монитор бесплатных моделей — 2026-12-21
+# Монитор бесплатных моделей — 2026-12-22
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
-## Новые кандидаты, готовые к проверке (13)
+## Новые кандидаты, готовые к проверке (14)
 
 | Сервис | Base URL | Бесплатно | Лимиты | Без ключа | Ленты | /models |
 |---|---|---|---|---|---|---|
+| AetherComputee 🆕 | https://api.aethercomputee.com/v1 | truly_free | 5 RPM, 5 concurrent requests; 5M tokens per day (claimed manually in the console |  | nejib1 | open |
 | AMD Radeon Cloud (Token Factory) | https://developer.amd.com.cn/radeon/api/v1 | truly_free | 20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests pe |  | nejib1 | key |
 | AxForge | https://api.axforge.ai/v1 | truly_free | 120 calls/minute per key for each kind of call; 1 concurrent call on free accoun |  | mnfst, nejib1 | key |
 | CLōD | https://api.clod.io/v1 | listed |  |  | mnfst | open |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
 | VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | open |
-| GrexLabs | https://www.grexlabs.in/api/v1 | truly_free | Unlimited (fair use); No daily counter |  | nejib1 | open |
+| Inferaft 🆕 | https://inferaft.com/v1 | truly_free | 2 requests at a time on the free daily tokens (up to 64 on a plan or credits); 5 |  | nejib1 | key |
 | Inferbase | https://api.inferbase.ai/v1 | truly_free | 100 managed requests per day; $0.50 of managed model usage per day; 5,000 reques |  | nejib1 | open |
 | Inpherio | https://inpherio.co.uk/v1 | truly_free | Up to 50 calls/hour per model (each model has its own limit); one free request a |  | mnfst, nejib1 | open |
 | Zro (MoonMath) | https://zro.moonmath.ai/v1 | truly_free | Daily usage allowance (amount not published); Resets every day (Flash models onl |  | nejib1 | key |
-| OrcaRouter | https://api.orcarouter.ai/v1 | truly_free | 10 RPM without top-up (Hy4 preview: 50 RPM); 50 requests/day without top-up (Hy4 |  | nejib1 | open |
+| OrcaRouter | https://api.orcarouter.ai/v1 | truly_free | 10 RPM without top-up; 50 requests/day without top-up, reset at 00:00 UTC |  | nejib1 | open |
 | Plugsky | https://api.plugsky.com/v1 | truly_free | 30 RPM; 500 requests/day (about 100/day for accounts created from 2 Nov 2026) |  | nejib1 | open |
 | Routeway | https://api.routeway.ai/v1 | truly_free | 5 RPM on :free models; 200 requests/day |  | nejib1 | open |
 | Vaaya | https://vaaya.ai/api/llm/v1 | truly_free | 30 requests per minute; 200,000 tokens per day, shared across free models |  | mnfst, nejib1 | open |
 
-## Остальные новые (одна лента без проверки, адрес не отвечает или непроверенный релей): 9
+## Остальные новые (одна лента без проверки, адрес не отвечает или непроверенный релей): 8
 
 - IBM watsonx.ai (Lite plan) — https://us-south.ml.cloud.ibm.com/ml/v1/text/chat?version=2025-02-11 (nejib1, /models: http-405)
-- Hanzo AI — https://api.hanzo.ai/v1 (nejib1, /models: dead)
 - Inola — https://api.inola.ai/v1/infer (nejib1, /models: http-404)
 - Kiosapi.id — https://api.kiosapi.id/v1 (nejib1, /models: open)
 - LLMTR — https://llmtr.com/v1 (nejib1, /models: open; в списке непроверенных релеев — только серый)
@@ -38,9 +38,8 @@
 
 Есть у нас, бесплатно у сервиса больше нет: —
 
-## Отказы (18)
+## Отказы (17)
 
-- AetherComputee — «бесплатные» закрытые модели у посредника
 - Architect Inference — разовый пробный объём, а не постоянный бесплатный тариф
 - AIHubMix (free models) — решено раньше: перепродавец; бесплатные маршруты похожи на раздачу подписок coding plan (разбор 04.12.2026)
 - BF16 — снятые защиты модели
