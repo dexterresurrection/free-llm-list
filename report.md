@@ -1,4 +1,4 @@
-# Монитор бесплатных моделей — 2026-12-22
+# Монитор бесплатных моделей — 2026-12-23
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
@@ -6,13 +6,13 @@
 
 | Сервис | Base URL | Бесплатно | Лимиты | Без ключа | Ленты | /models |
 |---|---|---|---|---|---|---|
-| AetherComputee 🆕 | https://api.aethercomputee.com/v1 | truly_free | 5 RPM, 5 concurrent requests; 5M tokens per day (claimed manually in the console |  | nejib1 | open |
+| AetherComputee | https://api.aethercomputee.com/v1 | truly_free | 5 RPM, 5 concurrent requests; 5M tokens per day (claimed manually in the console |  | nejib1 | open |
 | AMD Radeon Cloud (Token Factory) | https://developer.amd.com.cn/radeon/api/v1 | truly_free | 20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests pe |  | nejib1 | key |
 | AxForge | https://api.axforge.ai/v1 | truly_free | 120 calls/minute per key for each kind of call; 1 concurrent call on free accoun |  | mnfst, nejib1 | key |
 | CLōD | https://api.clod.io/v1 | listed |  |  | mnfst | open |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
 | VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | open |
-| Inferaft 🆕 | https://inferaft.com/v1 | truly_free | 2 requests at a time on the free daily tokens (up to 64 on a plan or credits); 5 |  | nejib1 | key |
+| Inferaft | https://inferaft.com/v1 | truly_free | 2 requests at a time on the free daily tokens (up to 64 on a plan or credits); 5 |  | nejib1 | key |
 | Inferbase | https://api.inferbase.ai/v1 | truly_free | 100 managed requests per day; $0.50 of managed model usage per day; 5,000 reques |  | nejib1 | open |
 | Inpherio | https://inpherio.co.uk/v1 | truly_free | Up to 50 calls/hour per model (each model has its own limit); one free request a |  | mnfst, nejib1 | open |
 | Zro (MoonMath) | https://zro.moonmath.ai/v1 | truly_free | Daily usage allowance (amount not published); Resets every day (Flash models onl |  | nejib1 | key |
@@ -34,14 +34,15 @@
 
 ## OpenRouter: бесплатные модели
 
-Есть у сервиса, нет у нас: google/gemma-4-26b-a4b-it:free, google/lyria-3-clip-preview, google/lyria-3-pro-preview, google/lyria-4, liquid/lfm-3-1.7b:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, openrouter/free, prime-intellect/intellect-4:free, recursive/flint-v1.1:free, scaledown/toolcall-fast:free, scaledown/toolcall:free, z-ai/glm-5.3:free, ~recursive/flint-latest:free, ~z-ai/glm-latest:free
+Есть у сервиса, нет у нас: google/gemma-4-26b-a4b-it:free, google/lyria-3-clip-preview, google/lyria-3-pro-preview, google/lyria-4, liquid/lfm-3-1.7b:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, openrouter/free, particle-ai/particle-1:free, prime-intellect/intellect-4:free, recursive/flint-v1.1:free, scaledown/toolcall:free, z-ai/glm-5.3:free, ~recursive/flint-latest:free, ~z-ai/glm-latest:free
 
 Есть у нас, бесплатно у сервиса больше нет: —
 
-## Отказы (17)
+## Отказы (18)
 
 - Architect Inference — разовый пробный объём, а не постоянный бесплатный тариф
 - AIHubMix (free models) — решено раньше: перепродавец; бесплатные маршруты похожи на раздачу подписок coding plan (разбор 04.12.2026)
+- Ant Digital DTMaaS — разовый пробный объём, а не постоянный бесплатный тариф
 - BF16 — снятые защиты модели
 - Cerebrium — разовый пробный объём, а не постоянный бесплатный тариф
 - CheapLLM — решено раньше: бета закончилась, с 09.12 платно, оператор не указан (разбор 04.12.2026)

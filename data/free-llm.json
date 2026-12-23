@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -809,7 +809,7 @@
    "name": "Groq",
    "base": "https://api.groq.com/openai/v1",
    "free": "truly_free",
-   "limits": "30 RPM; 8K TPM on most chat models (varies by model); 1,000 requests/day and 200K tokens/day on gpt-oss / Qwen (varies by model)",
+   "limits": "10 RPM on chat models and Whisper; 8K TPM on most chat models; 100 requests/day and 200K tokens/day per gpt-oss / Qwen model",
    "anonymous": false,
    "verified": true,
    "models": [
@@ -1358,6 +1358,22 @@
     "intellect-4-free"
    ],
    "why": "решено раньше: перепродавец; бесплатные маршруты похожи на раздачу подписок coding plan (разбор 04.12.2026)",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "Ant Digital DTMaaS",
+   "base": "https://maas-api.antdigital.com/v1",
+   "free": "trial_credits",
+   "limits": "No daily quota published",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "qwen3.6-plus",
+    "lingdt-3.0-flash"
+   ],
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
    "sources": [
     "nejib1"
    ]
