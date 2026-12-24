@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -38,6 +38,23 @@
     "MiniCPM-V-4.7-35B-A3B",
     "Gemma-4-31B-IT",
     "Qwen3.8-27B"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "key",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "dl.new",
+   "base": "https://api.dl.new/v1",
+   "free": "truly_free",
+   "limits": "No per-minute limit published; standard route (providers measured at 60 tok/s or more); No daily limit published",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek/deepseek-v4.1-flash-1214"
    ],
    "sources": [
     "nejib1"
@@ -388,7 +405,7 @@
    "sources": [
     "nejib1"
    ],
-   "models_endpoint": "key",
+   "models_endpoint": "dead",
    "ready_for_review": false,
    "relay_watch": false
   },
@@ -1502,6 +1519,25 @@
    "why": "решено раньше: условия LLM7 запрещают встраивание и перепродажу без письменного разрешения; бесплатного доступа без ключа больше нет (проверено 04.12.2026)",
    "sources": [
     "mnfst"
+   ]
+  },
+  {
+   "name": "OakLM",
+   "base": "https://api.oaklm.com/v1",
+   "free": "trial_credits",
+   "limits": "Limited number of free credits granted each day",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-flash-4.1-cyber",
+    "glm-5.3-flash-cyber",
+    "deepseek-v4.1-flash-1214",
+    "glm-5.3",
+    "nemotron-3-super-120b"
+   ],
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
    ]
   },
   {
