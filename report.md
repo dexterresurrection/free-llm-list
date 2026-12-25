@@ -1,4 +1,4 @@
-# Монитор бесплатных моделей — 2026-12-24
+# Монитор бесплатных моделей — 2026-12-25
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
@@ -8,7 +8,7 @@
 |---|---|---|---|---|---|---|
 | AetherComputee | https://api.aethercomputee.com/v1 | truly_free | 5 RPM, 5 concurrent requests; 5M tokens per day (claimed manually in the console |  | nejib1 | open |
 | AMD Radeon Cloud (Token Factory) | https://developer.amd.com.cn/radeon/api/v1 | truly_free | 20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests pe |  | nejib1 | key |
-| dl.new 🆕 | https://api.dl.new/v1 | truly_free | No per-minute limit published; standard route (providers measured at 60 tok/s or |  | nejib1 | key |
+| dl.new | https://api.dl.new/v1 | truly_free | No per-minute limit published; standard route (providers measured at 60 tok/s or |  | nejib1 | key |
 | AxForge | https://api.axforge.ai/v1 | truly_free | 120 calls/minute per key for each kind of call; 1 concurrent call on free accoun |  | mnfst, nejib1 | key |
 | CLōD | https://api.clod.io/v1 | listed |  |  | mnfst | open |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
@@ -30,7 +30,7 @@
 - LLMTR — https://llmtr.com/v1 (nejib1, /models: open; в списке непроверенных релеев — только серый)
 - Moark (Gitee AI) — https://api.moark.com/v1 (nejib1, /models: open)
 - NLP Cloud — https://api.nlpcloud.io/v1 (nejib1, /models: http-404)
-- SenseNova (SenseTime) — https://token.sensenova.cn/v1 (nejib1, /models: dead)
+- SenseNova (SenseTime) — https://token.sensenova.cn/v1 (nejib1, /models: key)
 - SimpleLLM — https://api.simplellm.eu/v1 (nejib1, /models: key)
 
 ## OpenRouter: бесплатные модели
