@@ -1,8 +1,8 @@
-# Монитор бесплатных моделей — 2026-12-25
+# Монитор бесплатных моделей — 2026-12-26
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
-## Новые кандидаты, готовые к проверке (15)
+## Новые кандидаты, готовые к проверке (18)
 
 | Сервис | Base URL | Бесплатно | Лимиты | Без ключа | Ленты | /models |
 |---|---|---|---|---|---|---|
@@ -11,6 +11,7 @@
 | dl.new | https://api.dl.new/v1 | truly_free | No per-minute limit published; standard route (providers measured at 60 tok/s or |  | nejib1 | key |
 | AxForge | https://api.axforge.ai/v1 | truly_free | 120 calls/minute per key for each kind of call; 1 concurrent call on free accoun |  | mnfst, nejib1 | key |
 | CLōD | https://api.clod.io/v1 | listed |  |  | mnfst | open |
+| FLOPMesh 🆕 | https://api.flopmesh.com/v1 | truly_free | 30 requests/min and 4 concurrent requests per key (provider-stated) |  | nejib1 | open |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
 | VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | open |
 | Inferaft | https://inferaft.com/v1 | truly_free | 2 requests at a time on the free daily tokens (up to 64 on a plan or credits); 5 |  | nejib1 | key |
@@ -20,6 +21,8 @@
 | OrcaRouter | https://api.orcarouter.ai/v1 | truly_free | 10 RPM without top-up; 50 requests/day without top-up, reset at 00:00 UTC |  | nejib1 | open |
 | Plugsky | https://api.plugsky.com/v1 | truly_free | 30 RPM; 500 requests/day (about 100/day for accounts created from 2 Nov 2026) |  | nejib1 | open |
 | Routeway | https://api.routeway.ai/v1 | truly_free | 5 RPM on :free models; 200 requests/day |  | nejib1 | open |
+| SuperToken 🆕 | https://std.ai.id/v1 | truly_free | Not published for free models; Shared-key free tier: daily quota shared by all u |  | nejib1 | key |
+| TensorNet App 🆕 | https://api.tensornet.app/v1 | truly_free | 6 requests/minute, 2 concurrent per person; 200 requests/day per person (3,000/d |  | nejib1 | open |
 | Vaaya | https://vaaya.ai/api/llm/v1 | truly_free | 30 requests per minute; 200,000 tokens per day, shared across free models |  | mnfst, nejib1 | open |
 
 ## Остальные новые (одна лента без проверки, адрес не отвечает или непроверенный релей): 8

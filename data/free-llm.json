@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -121,6 +121,25 @@
    ],
    "models_endpoint": "http-405",
    "ready_for_review": false,
+   "relay_watch": false
+  },
+  {
+   "name": "FLOPMesh",
+   "base": "https://api.flopmesh.com/v1",
+   "free": "truly_free",
+   "limits": "30 requests/min and 4 concurrent requests per key (provider-stated)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "qwen/qwen3-14b",
+    "qwen/qwen3-32b-fp8",
+    "qwen/qwen2.5-14b-instruct"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
    "relay_watch": false
   },
   {
@@ -425,6 +444,44 @@
    ],
    "models_endpoint": "key",
    "ready_for_review": false,
+   "relay_watch": false
+  },
+  {
+   "name": "SuperToken",
+   "base": "https://std.ai.id/v1",
+   "free": "truly_free",
+   "limits": "Not published for free models; Shared-key free tier: daily quota shared by all users, reset at 00:00 UTC (amount not published)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "st/deepseek-v4.1-flash-free",
+    "st/deepseek-ai/DeepSeek-V4-Flash-0731-free",
+    "st/MiniMaxAI/MiniMax-M2.7:FREE",
+    "st/zai-org/GLM-5.3-Flash:FREE",
+    "st/auto"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "key",
+   "ready_for_review": true,
+   "relay_watch": false
+  },
+  {
+   "name": "TensorNet App",
+   "base": "https://api.tensornet.app/v1",
+   "free": "truly_free",
+   "limits": "6 requests/minute, 2 concurrent per person; 200 requests/day per person (3,000/day shared by all users), resets at 00:00 UTC",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "qwen/qwen3-14b"
+   ],
+   "sources": [
+    "nejib1"
+   ],
+   "models_endpoint": "open",
+   "ready_for_review": true,
    "relay_watch": false
   },
   {
