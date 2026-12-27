@@ -1,5 +1,5 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -1473,6 +1473,21 @@
    ]
   },
   {
+   "name": "Arka (BuildItOmi)",
+   "base": "https://api.builditomi.com/v1",
+   "free": "trial_credits",
+   "limits": "No per-minute or concurrency limit; requests queue when the service is busy; No per-account daily quota",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "arka-1.2-max"
+   ],
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
    "name": "Cerebrium",
    "base": "https://api.cortex.cerebrium.ai/v4",
    "free": "trial_credits",
@@ -1510,6 +1525,26 @@
     "zai-org/GLM-5.3-Flash",
     "MiniMaxAI/MiniMax-M2.7",
     "deepseek-ai/DeepSeek-V4-Flash-0731"
+   ],
+   "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "DropRouter",
+   "base": "https://droprouter.com/v1",
+   "free": "trial_credits",
+   "limits": "Not published (HTTP 429 when exceeded)",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "qwen3-coder",
+    "deepseek-v3-2",
+    "gemini-3-5-flash-lite",
+    "gemini-3-1-flash-lite",
+    "kimi-k2-5",
+    "gpt-oss-20b"
    ],
    "why": "разовый пробный объём, а не постоянный бесплатный тариф",
    "sources": [
@@ -1676,7 +1711,7 @@
   {
    "name": "UncensoredLabs",
    "base": "https://uncensoredlabs.dev/v1",
-   "free": "trial_credits",
+   "free": "truly_free",
    "limits": "Not published (HTTP 429 with Retry-After when limited); No daily quota published",
    "anonymous": false,
    "verified": true,
@@ -1688,8 +1723,8 @@
     "glm-5.3-flash-abliterated",
     "deepseek-v4.1-flash-1214",
     "deepseek-v4.1-flash-1214-abliterated",
-    "mistral-5-nano-abliterated",
-    "qwen4-35b-a3b-abliterated"
+    "qwen4-35b-a3b-abliterated:free",
+    "mistral-5-nano-abliterated:free"
    ],
    "why": "снятые защиты модели",
    "sources": [
