@@ -1,8 +1,8 @@
-# Монитор бесплатных моделей — 2026-12-27
+# Монитор бесплатных моделей — 2026-12-28
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
-## Новые кандидаты, готовые к проверке (18)
+## Новые кандидаты, готовые к проверке (20)
 
 | Сервис | Base URL | Бесплатно | Лимиты | Без ключа | Ленты | /models |
 |---|---|---|---|---|---|---|
@@ -10,29 +10,31 @@
 | AMD Radeon Cloud (Token Factory) | https://developer.amd.com.cn/radeon/api/v1 | truly_free | 20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests pe |  | nejib1 | key |
 | dl.new | https://api.dl.new/v1 | truly_free | No per-minute limit published; standard route (providers measured at 60 tok/s or |  | nejib1 | key |
 | AxForge | https://api.axforge.ai/v1 | truly_free | 120 calls/minute per key for each kind of call; 1 concurrent call on free accoun |  | mnfst, nejib1 | key |
-| CLōD | https://api.clod.io/v1 | listed |  |  | mnfst | open |
+| CLoD | https://api.clod.io/v1 | truly_free | Not published for the free tier; 50 text requests, 5 images and 3 videos per day |  | mnfst, nejib1 | open |
 | FLOPMesh | https://api.flopmesh.com/v1 | truly_free | 30 requests/min and 4 concurrent requests per key (provider-stated) |  | nejib1 | open |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
 | VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | open |
-| Inferaft | https://inferaft.com/v1 | truly_free | 2 requests at a time on the free daily tokens (up to 64 on a plan or credits); 5 |  | nejib1 | key |
-| Inferbase | https://api.inferbase.ai/v1 | truly_free | 100 managed requests per day; $0.50 of managed model usage per day; 5,000 reques |  | nejib1 | open |
-| Inpherio | https://inpherio.co.uk/v1 | truly_free | Up to 50 calls/hour per model (each model has its own limit); one free request a |  | mnfst, nejib1 | open |
+| Heli 🆕 | https://getheli.ru/v1 | truly_free | 10 requests/minute per account; 100 requests/day per account |  | nejib1 | key |
+| Inferaft | https://inferaft.com/v1 | truly_free | 2 requests at a time on the free daily tokens (up to 64 on a plan or credits); U |  | nejib1 | key |
+| Inpherio | https://inpherio.co.uk/v1 | truly_free | Up to 20 calls/hour per model (each model shows its own limit); one free request |  | mnfst, nejib1 | open |
+| KRAFTON Raon 🆕 | https://raon-api.krafton.ai/v1 | truly_free | Requests and tokens per minute, shown only in the console |  | nejib1 | key |
 | Zro (MoonMath) | https://zro.moonmath.ai/v1 | truly_free | Daily usage allowance (amount not published); Resets every day (Flash models onl |  | nejib1 | key |
+| Munito AI 🆕 | https://api.munito.ai/inference/v1 | truly_free | 2.5 to 20 requests/minute depending on the model (2.5 on DeepSeek V4.1 Flash 121 |  | nejib1 | open |
 | OrcaRouter | https://api.orcarouter.ai/v1 | truly_free | 10 RPM without top-up; 50 requests/day without top-up, reset at 00:00 UTC |  | nejib1 | open |
 | Plugsky | https://api.plugsky.com/v1 | truly_free | 30 RPM; 500 requests/day (about 100/day for accounts created from 2 Nov 2026) |  | nejib1 | open |
 | Routeway | https://api.routeway.ai/v1 | truly_free | 5 RPM on :free models; 200 requests/day |  | nejib1 | open |
-| SuperToken | https://std.ai.id/v1 | truly_free | Not published for free models; Shared-key free tier: daily quota shared by all u |  | nejib1 | key |
+| SuperToken | https://std.ai.id/v1 | truly_free | Not published; HTTP 429 when a free model is busy or used up; Shared key: 200M t |  | nejib1 | key |
 | TensorNet App | https://api.tensornet.app/v1 | truly_free | 6 requests/minute, 2 concurrent per person; 200 requests/day per person (3,000/d |  | nejib1 | open |
 | Vaaya | https://vaaya.ai/api/llm/v1 | truly_free | 30 requests per minute; 200,000 tokens per day, shared across free models |  | mnfst, nejib1 | open |
 
 ## Остальные новые (одна лента без проверки, адрес не отвечает или непроверенный релей): 8
 
 - IBM watsonx.ai (Lite plan) — https://us-south.ml.cloud.ibm.com/ml/v1/text/chat?version=2025-02-11 (nejib1, /models: http-405)
+- EdgeOne Makers Models — https://ai-gateway.edgeone.link/v1 (nejib1, /models: http-404)
 - Inola — https://api.inola.ai/v1/infer (nejib1, /models: http-404)
 - Kiosapi.id — https://api.kiosapi.id/v1 (nejib1, /models: open)
 - LLMTR — https://llmtr.com/v1 (nejib1, /models: open; в списке непроверенных релеев — только серый)
 - Moark (Gitee AI) — https://api.moark.com/v1 (nejib1, /models: open)
-- NLP Cloud — https://api.nlpcloud.io/v1 (nejib1, /models: http-404)
 - SenseNova (SenseTime) — https://token.sensenova.cn/v1 (nejib1, /models: key)
 - SimpleLLM — https://api.simplellm.eu/v1 (nejib1, /models: key)
 
@@ -42,19 +44,20 @@
 
 Есть у нас, бесплатно у сервиса больше нет: —
 
-## Отказы (21)
+## Отказы (22)
 
 - Architect Inference — разовый пробный объём, а не постоянный бесплатный тариф
 - AIHubMix (free models) — решено раньше: перепродавец; бесплатные маршруты похожи на раздачу подписок coding plan (разбор 04.12.2026)
 - Ant Digital DTMaaS — разовый пробный объём, а не постоянный бесплатный тариф
 - BF16 — снятые защиты модели
 - Arka (BuildItOmi) — разовый пробный объём, а не постоянный бесплатный тариф
-- Cerebrium — разовый пробный объём, а не постоянный бесплатный тариф
-- CheapLLM — решено раньше: бета закончилась, с 09.12 платно, оператор не указан (разбор 04.12.2026)
+- Coze — «бесплатные» закрытые модели у посредника
 - Dahl Inference — разовый пробный объём, а не постоянный бесплатный тариф
 - DropRouter — разовый пробный объём, а не постоянный бесплатный тариф
 - Hackrouter — снятые защиты модели
 - HPC-AI Model APIs — разовый пробный объём, а не постоянный бесплатный тариф
+- Inferbase — разовый пробный объём, а не постоянный бесплатный тариф
+- Infercom — разовый пробный объём, а не постоянный бесплатный тариф
 - Kado — реклама в ответах
 - LLM7.io — решено раньше: условия LLM7 запрещают встраивание и перепродажу без письменного разрешения; бесплатного доступа без ключа больше нет (проверено 04.12.2026)
 - OakLM — разовый пробный объём, а не постоянный бесплатный тариф
