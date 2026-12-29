@@ -1,8 +1,8 @@
-# Монитор бесплатных моделей — 2026-12-28
+# Монитор бесплатных моделей — 2026-12-29
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
-## Новые кандидаты, готовые к проверке (20)
+## Новые кандидаты, готовые к проверке (19)
 
 | Сервис | Base URL | Бесплатно | Лимиты | Без ключа | Ленты | /models |
 |---|---|---|---|---|---|---|
@@ -14,12 +14,11 @@
 | FLOPMesh | https://api.flopmesh.com/v1 | truly_free | 30 requests/min and 4 concurrent requests per key (provider-stated) |  | nejib1 | open |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
 | VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | open |
-| Heli 🆕 | https://getheli.ru/v1 | truly_free | 10 requests/minute per account; 100 requests/day per account |  | nejib1 | key |
 | Inferaft | https://inferaft.com/v1 | truly_free | 2 requests at a time on the free daily tokens (up to 64 on a plan or credits); U |  | nejib1 | key |
 | Inpherio | https://inpherio.co.uk/v1 | truly_free | Up to 20 calls/hour per model (each model shows its own limit); one free request |  | mnfst, nejib1 | open |
-| KRAFTON Raon 🆕 | https://raon-api.krafton.ai/v1 | truly_free | Requests and tokens per minute, shown only in the console |  | nejib1 | key |
+| KRAFTON Raon | https://raon-api.krafton.ai/v1 | truly_free | Requests and tokens per minute, shown only in the console |  | nejib1 | key |
 | Zro (MoonMath) | https://zro.moonmath.ai/v1 | truly_free | Daily usage allowance (amount not published); Resets every day (Flash models onl |  | nejib1 | key |
-| Munito AI 🆕 | https://api.munito.ai/inference/v1 | truly_free | 2.5 to 20 requests/minute depending on the model (2.5 on DeepSeek V4.1 Flash 121 |  | nejib1 | open |
+| Munito AI | https://api.munito.ai/inference/v1 | truly_free | 2.5 to 20 requests/minute depending on the model (2.5 on DeepSeek V4.1 Flash 121 |  | nejib1 | open |
 | OrcaRouter | https://api.orcarouter.ai/v1 | truly_free | 10 RPM without top-up; 50 requests/day without top-up, reset at 00:00 UTC |  | nejib1 | open |
 | Plugsky | https://api.plugsky.com/v1 | truly_free | 30 RPM; 500 requests/day (about 100/day for accounts created from 2 Nov 2026) |  | nejib1 | open |
 | Routeway | https://api.routeway.ai/v1 | truly_free | 5 RPM on :free models; 200 requests/day |  | nejib1 | open |
@@ -27,15 +26,16 @@
 | TensorNet App | https://api.tensornet.app/v1 | truly_free | 6 requests/minute, 2 concurrent per person; 200 requests/day per person (3,000/d |  | nejib1 | open |
 | Vaaya | https://vaaya.ai/api/llm/v1 | truly_free | 30 requests per minute; 200,000 tokens per day, shared across free models |  | mnfst, nejib1 | open |
 
-## Остальные новые (одна лента без проверки, адрес не отвечает или непроверенный релей): 8
+## Остальные новые (одна лента без проверки, адрес не отвечает или непроверенный релей): 9
 
 - IBM watsonx.ai (Lite plan) — https://us-south.ml.cloud.ibm.com/ml/v1/text/chat?version=2025-02-11 (nejib1, /models: http-405)
 - EdgeOne Makers Models — https://ai-gateway.edgeone.link/v1 (nejib1, /models: http-404)
+- Heli — https://getheli.ru/v1 (nejib1, /models: key; в списке непроверенных релеев — только серый)
 - Inola — https://api.inola.ai/v1/infer (nejib1, /models: http-404)
 - Kiosapi.id — https://api.kiosapi.id/v1 (nejib1, /models: open)
 - LLMTR — https://llmtr.com/v1 (nejib1, /models: open; в списке непроверенных релеев — только серый)
 - Moark (Gitee AI) — https://api.moark.com/v1 (nejib1, /models: open)
-- SenseNova (SenseTime) — https://token.sensenova.cn/v1 (nejib1, /models: key)
+- SenseNova (SenseTime) — https://token.sensenova.cn/v1 (nejib1, /models: dead)
 - SimpleLLM — https://api.simplellm.eu/v1 (nejib1, /models: key)
 
 ## OpenRouter: бесплатные модели
@@ -44,7 +44,7 @@
 
 Есть у нас, бесплатно у сервиса больше нет: —
 
-## Отказы (22)
+## Отказы (21)
 
 - Architect Inference — разовый пробный объём, а не постоянный бесплатный тариф
 - AIHubMix (free models) — решено раньше: перепродавец; бесплатные маршруты похожи на раздачу подписок coding plan (разбор 04.12.2026)
@@ -60,7 +60,6 @@
 - Infercom — разовый пробный объём, а не постоянный бесплатный тариф
 - Kado — реклама в ответах
 - LLM7.io — решено раньше: условия LLM7 запрещают встраивание и перепродажу без письменного разрешения; бесплатного доступа без ключа больше нет (проверено 04.12.2026)
-- OakLM — разовый пробный объём, а не постоянный бесплатный тариф
 - Regolo.ai — разовый пробный объём, а не постоянный бесплатный тариф
 - Replicate — разовый пробный объём, а не постоянный бесплатный тариф
 - Sail Research — разовый пробный объём, а не постоянный бесплатный тариф
