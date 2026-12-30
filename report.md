@@ -1,4 +1,4 @@
-# Монитор бесплатных моделей — 2026-12-29
+# Монитор бесплатных моделей — 2026-12-30
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
@@ -13,7 +13,7 @@
 | CLoD | https://api.clod.io/v1 | truly_free | Not published for the free tier; 50 text requests, 5 images and 3 videos per day |  | mnfst, nejib1 | open |
 | FLOPMesh | https://api.flopmesh.com/v1 | truly_free | 30 requests/min and 4 concurrent requests per key (provider-stated) |  | nejib1 | open |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
-| VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | open |
+| VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | key |
 | Inferaft | https://inferaft.com/v1 | truly_free | 2 requests at a time on the free daily tokens (up to 64 on a plan or credits); U |  | nejib1 | key |
 | Inpherio | https://inpherio.co.uk/v1 | truly_free | Up to 20 calls/hour per model (each model shows its own limit); one free request |  | mnfst, nejib1 | open |
 | KRAFTON Raon | https://raon-api.krafton.ai/v1 | truly_free | Requests and tokens per minute, shown only in the console |  | nejib1 | key |
@@ -35,7 +35,7 @@
 - Kiosapi.id — https://api.kiosapi.id/v1 (nejib1, /models: open)
 - LLMTR — https://llmtr.com/v1 (nejib1, /models: open; в списке непроверенных релеев — только серый)
 - Moark (Gitee AI) — https://api.moark.com/v1 (nejib1, /models: open)
-- SenseNova (SenseTime) — https://token.sensenova.cn/v1 (nejib1, /models: dead)
+- SenseNova (SenseTime) — https://token.sensenova.cn/v1 (nejib1, /models: key)
 - SimpleLLM — https://api.simplellm.eu/v1 (nejib1, /models: key)
 
 ## OpenRouter: бесплатные модели
