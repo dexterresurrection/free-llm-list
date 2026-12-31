@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "about": "Free tiers of LLM APIs with personal keys. Candidates are gathered daily from open feeds, filtered by our rules and probed with one keyless GET /models; a service is added to the Vice AI catalog only after its terms and limits are checked at the provider.",
  "candidates": [
   {
@@ -57,6 +57,7 @@
     "deepseek/deepseek-v4.1-flash-1214"
    ],
    "sources": [
+    "mnfst",
     "nejib1"
    ],
    "models_endpoint": "key",
@@ -131,6 +132,19 @@
    "relay_watch": false
   },
   {
+   "name": "deRouter",
+   "base": "https://api.derouter.app/v1",
+   "free": "listed",
+   "anonymous": false,
+   "verified": true,
+   "sources": [
+    "mnfst"
+   ],
+   "models_endpoint": "other",
+   "ready_for_review": false,
+   "relay_watch": false
+  },
+  {
    "name": "EdgeOne Makers Models",
    "base": "https://ai-gateway.edgeone.link/v1",
    "free": "truly_free",
@@ -166,6 +180,7 @@
     "qwen/qwen2.5-14b-instruct"
    ],
    "sources": [
+    "mnfst",
     "nejib1"
    ],
    "models_endpoint": "open",
@@ -1513,6 +1528,21 @@
    ]
   },
   {
+   "name": "Anti-Refusal",
+   "base": "https://api.antirefusal.com/v1",
+   "free": "trial_credits",
+   "limits": "60 requests per 60 seconds, 6 concurrent requests; No daily quota documented for the trial",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "deepseek-v4.1-flash-uncensored"
+   ],
+   "why": "снятые защиты модели",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
    "name": "BF16",
    "base": "https://api.bf16.ai/v1",
    "free": "trial_credits",
@@ -1780,6 +1810,21 @@
     "MiniCPM-V-4.7-1B"
    ],
    "why": "разовый пробный объём, а не постоянный бесплатный тариф",
+   "sources": [
+    "nejib1"
+   ]
+  },
+  {
+   "name": "TrueOpen",
+   "base": "https://llm.trueopen.ai/v1",
+   "free": "trial_credits",
+   "limits": "Per-account requests per minute and concurrency limits (figures not published); See provider",
+   "anonymous": false,
+   "verified": true,
+   "models": [
+    "huihui-ai/huihui-qwen3.8-27b-abliterated"
+   ],
+   "why": "снятые защиты модели",
    "sources": [
     "nejib1"
    ]

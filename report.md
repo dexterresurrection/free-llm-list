@@ -1,4 +1,4 @@
-# Монитор бесплатных моделей — 2026-12-30
+# Монитор бесплатных моделей — 2026-12-31
 
 Ленты: nejib1 ok, nejib1-changelog ok, mnfst ok, openrouter ok, relays ok
 
@@ -8,10 +8,10 @@
 |---|---|---|---|---|---|---|
 | AetherComputee | https://api.aethercomputee.com/v1 | truly_free | 5 RPM, 5 concurrent requests; 5M tokens per day (claimed manually in the console |  | nejib1 | open |
 | AMD Radeon Cloud (Token Factory) | https://developer.amd.com.cn/radeon/api/v1 | truly_free | 20 RPM per account, 30 RPM per API key, 120 RPM per IP, 8 concurrent requests pe |  | nejib1 | key |
-| dl.new | https://api.dl.new/v1 | truly_free | No per-minute limit published; standard route (providers measured at 60 tok/s or |  | nejib1 | key |
+| dl.new | https://api.dl.new/v1 | truly_free | No per-minute limit published; standard route (providers measured at 60 tok/s or |  | mnfst, nejib1 | key |
 | AxForge | https://api.axforge.ai/v1 | truly_free | 120 calls/minute per key for each kind of call; 1 concurrent call on free accoun |  | mnfst, nejib1 | key |
 | CLoD | https://api.clod.io/v1 | truly_free | Not published for the free tier; 50 text requests, 5 images and 3 videos per day |  | mnfst, nejib1 | open |
-| FLOPMesh | https://api.flopmesh.com/v1 | truly_free | 30 requests/min and 4 concurrent requests per key (provider-stated) |  | nejib1 | open |
+| FLOPMesh | https://api.flopmesh.com/v1 | truly_free | 30 requests/min and 4 concurrent requests per key (provider-stated) |  | mnfst, nejib1 | open |
 | FreeInference | https://freeinference.org/v1 | truly_free | Not published ("generous quota"; HTTP 429 when rate-limited); No published daily |  | nejib1 | open |
 | VLM Run Gateway | https://gateway.vlm.run/v1/openai | trial_credits | Anonymous: 10/min, 30/hr per IP; with free key: 240/min, 10,000/hr; Anonymous: 1 | да | nejib1 | key |
 | Inferaft | https://inferaft.com/v1 | truly_free | 2 requests at a time on the free daily tokens (up to 64 on a plan or credits); U |  | nejib1 | key |
@@ -26,9 +26,10 @@
 | TensorNet App | https://api.tensornet.app/v1 | truly_free | 6 requests/minute, 2 concurrent per person; 200 requests/day per person (3,000/d |  | nejib1 | open |
 | Vaaya | https://vaaya.ai/api/llm/v1 | truly_free | 30 requests per minute; 200,000 tokens per day, shared across free models |  | mnfst, nejib1 | open |
 
-## Остальные новые (одна лента без проверки, адрес не отвечает или непроверенный релей): 9
+## Остальные новые (одна лента без проверки, адрес не отвечает или непроверенный релей): 10
 
 - IBM watsonx.ai (Lite plan) — https://us-south.ml.cloud.ibm.com/ml/v1/text/chat?version=2025-02-11 (nejib1, /models: http-405)
+- deRouter — https://api.derouter.app/v1 (mnfst, /models: other)
 - EdgeOne Makers Models — https://ai-gateway.edgeone.link/v1 (nejib1, /models: http-404)
 - Heli — https://getheli.ru/v1 (nejib1, /models: key; в списке непроверенных релеев — только серый)
 - Inola — https://api.inola.ai/v1/infer (nejib1, /models: http-404)
@@ -44,11 +45,12 @@
 
 Есть у нас, бесплатно у сервиса больше нет: —
 
-## Отказы (21)
+## Отказы (23)
 
 - Architect Inference — разовый пробный объём, а не постоянный бесплатный тариф
 - AIHubMix (free models) — решено раньше: перепродавец; бесплатные маршруты похожи на раздачу подписок coding plan (разбор 04.12.2026)
 - Ant Digital DTMaaS — разовый пробный объём, а не постоянный бесплатный тариф
+- Anti-Refusal — снятые защиты модели
 - BF16 — снятые защиты модели
 - Arka (BuildItOmi) — разовый пробный объём, а не постоянный бесплатный тариф
 - Coze — «бесплатные» закрытые модели у посредника
@@ -65,6 +67,7 @@
 - Sail Research — разовый пробный объём, а не постоянный бесплатный тариф
 - Tencent Cloud TokenHub — разовый пробный объём, а не постоянный бесплатный тариф
 - AMD Token Lab — разовый пробный объём, а не постоянный бесплатный тариф
+- TrueOpen — снятые защиты модели
 - UncensoredLabs — снятые защиты модели
 - Voyage AI (embeddings & rerankers) — разовый пробный объём, а не постоянный бесплатный тариф
 
